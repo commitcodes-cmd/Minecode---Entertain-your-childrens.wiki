@@ -1,0 +1,12 @@
+# Minecode Wiki
+Minecode is a visual programming language for representation of Minecraft,
+It's essentially used as a minecraft coder, it's created originally on September 2nd 2025, and we probably **know that this is misrepresentation, we're sorry**
+Here's what it work and how it works:
+We injected Blockly on this, 
+Like:
+`Blockly.defineblockswithJSON`
+And let me guess, it's working right,
+And even this for easier way:
+`<script src: "https://unpkg.com/blockly/blockly.min.js">`
+It started with this:
+https://discord.com/channels/1383794859994779658/1383794861127368746/1401380982002810880
